@@ -60,6 +60,11 @@ Interested in Artificial Intelligence and Computer Science.
 <td align="center"><a href="https://github.com/oyueo-mm/Entry-AI-From-Scratch">GitHub</a></td>
 </tr>
 <tr>
+<td align="center"><b>MJUFind</b><br><sub>mju-lost-found</sub></td>
+<td align="center">명지대학교 학생을 위한 분실물·습득물 통합 서비스</td>
+<td align="center"><a href="https://github.com/oyueo-mm/mju-lost-found">GitHub</a> · <a href="https://mju-find.vercel.app/">Demo</a></td>
+</tr>
+<tr>
 <td align="center"><b>강화학습 시뮬레이터</b><br><sub>RL-Playground</sub></td>
 <td align="center">Q-Learning·SARSA의 학습 과정과 정책 변화를 시각화</td>
 <td align="center"><a href="https://github.com/oyueo-mm/RL-Playground">GitHub</a> · <a href="https://oyueo-mm.github.io/RL-Playground/">Demo</a></td>
@@ -73,11 +78,6 @@ Interested in Artificial Intelligence and Computer Science.
 <td align="center"><b>클러스터링 도감</b><br><sub>ClusterLab</sub></td>
 <td align="center">군집화 알고리즘의 내부 작동 과정을 단계별로 시각화</td>
 <td align="center"><a href="https://github.com/oyueo-mm/ClusterLab">GitHub</a> · <a href="https://oyueo-mm.github.io/ClusterLab/">Demo</a></td>
-</tr>
-<tr>
-<td align="center"><b>MJUFind</b><br><sub>mju-lost-found</sub></td>
-<td align="center">명지대학교 학생을 위한 분실물·습득물 통합 서비스</td>
-<td align="center"><a href="https://github.com/oyueo-mm/mju-lost-found">GitHub</a> · <a href="https://mju-find.vercel.app/">Demo</a></td>
 </tr>
 <tr>
 <td align="center"><b>쿼리도AI</b><br><sub>QuoridorAI</sub></td>
