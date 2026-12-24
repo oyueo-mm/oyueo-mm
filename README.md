@@ -8,9 +8,9 @@
 <a href="https://velog.io/@oyueo-mm/posts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-velog-dark.svg"><img src="assets/btn-velog-light.svg" width="82" alt="Velog"></picture></a>
 <a href="mailto:hoho96385210@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" width="78" alt="Email"></picture></a>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h1-dark.svg"><img src="assets/h1-light.svg" width="834" alt="서비스와 게임"></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/h1-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/h1-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h1-dark.svg"><img src="assets/h1-light.svg" width="834" alt="서비스와 게임"></picture></h2>
 
-<a href="https://mju-find.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mjufind-dark.webp"><img src="assets/mjufind-light.webp" width="415" alt="MJU Find: 문장과 사진으로 찾는 명지대 분실물 센터. 2026 명지대 바이브코딩 경진대회 장려상"></picture></a>
+<a href="https://mju-find.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mjufind-dark.webp"><img src="assets/mjufind-light.webp" width="415" alt="MJU Find: 검색부터 채팅까지의 화면 흐름. 문장과 사진으로 찾는 명지대 분실물 센터. 2026 명지대 바이브코딩 경진대회 장려상"></picture></a>
 <a href="https://yachtdicelab.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yacht-dark.webp"><img src="assets/yacht-light.webp" width="415" alt="요트다이스랩: AI, 친구와 겨루는 온라인 요트다이스"></picture></a>
 <a href="https://oyueo-mm.github.io/SnapPrompt/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/snapprompt-dark.webp"><img src="assets/snapprompt-light.webp" width="415" alt="SnapPrompt: 스크린샷에 표시한 지시를 AI에게 그대로 전하는 편집기"></picture></a>
 <a href="https://oyueo-mm.github.io/QuoridorAI/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quoridor-dark.webp"><img src="assets/quoridor-light.webp" width="415" alt="QuoridorAI: 쿼리도 AI와 두고, AI끼리 붙여 보기"></picture></a>
@@ -18,7 +18,7 @@
 <sub>코드: <a href="https://github.com/oyueo-mm/mju-lost-found">MJU Find</a> · <a href="https://github.com/oyueo-mm/YachtLab">요트다이스랩</a> · <a href="https://github.com/oyueo-mm/SnapPrompt">SnapPrompt</a> · <a href="https://github.com/oyueo-mm/QuoridorAI">QuoridorAI</a></sub><br>
 <sub>더 보기: <a href="https://yachtdicelab.app/research/">요트다이스 AI 연구 보고서</a> · <a href="https://apps.microsoft.com/detail/9PNMVMKM6XL7">SnapPrompt Windows 앱</a></sub>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h2-dark.svg"><img src="assets/h2-light.svg" width="834" alt="인터랙티브 실험실"></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/h2-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/h2-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h2-dark.svg"><img src="assets/h2-light.svg" width="834" alt="인터랙티브 실험실"></picture></h2>
 
 <a href="https://oyueo-mm.github.io/OptimizerLab/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/optimizer-dark.webp"><img src="assets/optimizer-light.webp" width="275" alt="OptimizerLab: 최적화 알고리즘 41종의 경로"></picture></a>
 <a href="https://oyueo-mm.github.io/RL-Playground/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rl-dark.webp"><img src="assets/rl-light.webp" width="275" alt="RL Playground: 강화학습이 배우는 과정"></picture></a>
@@ -29,21 +29,17 @@
 
 <sub>코드: <a href="https://github.com/oyueo-mm/OptimizerLab">OptimizerLab</a> · <a href="https://github.com/oyueo-mm/RL-Playground">RL Playground</a> · <a href="https://github.com/oyueo-mm/ClusterLab">ClusterLab</a> · <a href="https://github.com/oyueo-mm/VizLab">VizLab</a> · <a href="https://github.com/oyueo-mm/FourierLab">FourierLab</a> · <a href="https://github.com/oyueo-mm/EvolutionLab">EvolutionLab</a></sub>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h3-dark.svg"><img src="assets/h3-light.svg" width="834" alt="밑바닥부터 구현하기"></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/h3-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/h3-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h3-dark.svg"><img src="assets/h3-light.svg" width="834" alt="밑바닥부터 구현하기"></picture></h2>
 
 **[Entry AI From Scratch](https://github.com/oyueo-mm/Entry-AI-From-Scratch)**: 블록 코딩 플랫폼 엔트리로 인공지능 알고리즘을 직접 구현한 기록입니다.
 
-| 분야 | 구현한 알고리즘 |
-| :-- | :-- |
-| 머신러닝 | 선형·로지스틱 회귀, KNN, K-Means, DBSCAN, OPTICS, SOM, LVQ, 유전 알고리즘 |
-| 딥러닝 | ANN, CNN, RNN, GAN, DCGAN, VAE, β-VAE, CVAE, HVAE |
-| 강화학습 | Q-Learning, DQN |
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/blocks-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/blocks-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/blocks-dark.svg"><img src="assets/blocks-light.svg" width="834" alt="머신러닝: 선형 회귀, 로지스틱 회귀, KNN, K-Means, DBSCAN, OPTICS, SOM, LVQ, 유전 알고리즘. 딥러닝: ANN, CNN, RNN, GAN, DCGAN, VAE, β-VAE, CVAE, HVAE. 강화학습: Q-Learning, DQN"></picture>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h4-dark.svg"><img src="assets/h4-light.svg" width="834" alt="기술"></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/h4-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/h4-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h4-dark.svg"><img src="assets/h4-light.svg" width="834" alt="기술"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="834" alt="Python, TypeScript, Java, C, C++, R, React, Vite, Tailwind CSS, PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV, NumPy, Pandas, Matplotlib, Seaborn"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="834" alt="Python, TypeScript, Java, C, C++, R, React, Vite, Tailwind CSS, PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV, NumPy, Pandas, Matplotlib, Seaborn"></picture>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h5-dark.svg"><img src="assets/h5-light.svg" width="834" alt="기여 지형도"></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/h5-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/h5-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h5-dark.svg"><img src="assets/h5-light.svg" width="834" alt="기여 지형도"></picture></h2>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oyueo-mm/oyueo-mm/output/contrib-dark.svg"><img src="https://raw.githubusercontent.com/oyueo-mm/oyueo-mm/output/contrib-light.svg" width="834" alt="지난 1년의 GitHub 기여를 3D 막대로 쌓은 지형도"></picture>
 
