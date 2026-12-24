@@ -1,16 +1,15 @@
 <div align="center">
 
 # Hi there, I'm oyueo-mm
-
-🎓 명지대학교 인공지능전공 재학중  
+명지대학교 인공지능전공 재학중  
 Artificial Intelligence Undergraduate at Myongji University
 
-🧠 인공지능과 컴퓨터공학 전반에 관심이 있습니다.  
+인공지능과 컴퓨터공학 전반에 관심이 있습니다.  
 Interested in Artificial Intelligence and Computer Science.
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -43,7 +42,7 @@ Interested in Artificial Intelligence and Computer Science.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table align="center">
 <thead>
@@ -94,7 +93,7 @@ Interested in Artificial Intelligence and Computer Science.
 
 ---
 
-## 📬 Contact
+## Contact
 
 <p align="center">
 <a href="https://github.com/oyueo-mm"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="22" alt="GitHub"/></a>
