@@ -1,0 +1,31 @@
+name: 기여 지형도 갱신
+
+on:
+  schedule:
+    - cron: "17 18 * * *" # 매일 03:17 KST
+  workflow_dispatch:
+  push:
+    branches: [main, claude/readme-polish]
+    paths: [scripts/contributions.py, .github/workflows/contributions.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/contributions.py "$GITHUB_REPOSITORY_OWNER" dist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # main이 아닌 output 브랜치에만 올려서 Contributors에 봇이 뜨지 않게 한다.
+      - run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -q -m "기여 지형도 갱신"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          TOKEN: ${{ github.token }}
