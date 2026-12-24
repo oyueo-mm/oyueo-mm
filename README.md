@@ -1,11 +1,9 @@
 <div align="center">
 
 # Hi there, I'm oyueo-mm
-명지대학교 인공지능전공 재학중  
-Artificial Intelligence Undergraduate at Myongji University
+명지대학교 인공지능전공 재학 중
 
-인공지능과 컴퓨터공학 전반에 관심이 있습니다.  
-Interested in Artificial Intelligence and Computer Science.
+인공지능과 컴퓨터공학 전반에 관심이 있습니다.
 
 ---
 
@@ -47,46 +45,46 @@ Interested in Artificial Intelligence and Computer Science.
 <table align="center">
 <thead>
 <tr>
-<th align="center">Project</th>
-<th align="center">Description</th>
+<th align="left">Project</th>
+<th align="left">Description</th>
 <th align="center">Links</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td align="center"><b>엔트리로 만든 인공지능 알고리즘</b><br><sub>Entry-AI-From-Scratch</sub></td>
-<td align="center">엔트리로 머신러닝·딥러닝 알고리즘을 밑바닥부터 구현</td>
+<td align="left"><b>엔트리로 만든 인공지능 알고리즘</b><br><sub>Entry-AI-From-Scratch</sub></td>
+<td align="left">엔트리로 머신러닝·딥러닝 알고리즘을 밑바닥부터 구현</td>
 <td align="center"><a href="https://github.com/oyueo-mm/Entry-AI-From-Scratch">GitHub</a></td>
 </tr>
 <tr>
-<td align="center"><b>MJUFind</b><br><sub>mju-lost-found</sub></td>
-<td align="center">명지대학교 학생을 위한 분실물·습득물 통합 서비스</td>
+<td align="left"><b>MJUFind</b><br><sub>mju-lost-found</sub></td>
+<td align="left">명지대학교 학생을 위한 분실물·습득물 통합 서비스</td>
 <td align="center"><a href="https://github.com/oyueo-mm/mju-lost-found">GitHub</a> · <a href="https://mju-find.vercel.app/">Demo</a></td>
 </tr>
 <tr>
-<td align="center"><b>강화학습 시뮬레이터</b><br><sub>RL-Playground</sub></td>
-<td align="center">Q-Learning·SARSA의 학습 과정과 정책 변화를 시각화, 시뮬레이션</td>
+<td align="left"><b>강화학습 시뮬레이터</b><br><sub>RL-Playground</sub></td>
+<td align="left">Q-Learning·SARSA의 학습 과정과 정책 변화를 시각화, 시뮬레이션</td>
 <td align="center"><a href="https://github.com/oyueo-mm/RL-Playground">GitHub</a> · <a href="https://oyueo-mm.github.io/RL-Playground/">Demo</a></td>
 </tr>
 <tr>
-<td align="center"><b>시각화 도감</b><br><sub>VizLab</sub></td>
-<td align="center">다양한 데이터 시각화 기법을 탐색하고 실험하는 인터랙티브 도감</td>
+<td align="left"><b>시각화 도감</b><br><sub>VizLab</sub></td>
+<td align="left">다양한 데이터 시각화 기법을 탐색하고 실험하는 인터랙티브 도감</td>
 <td align="center"><a href="https://github.com/oyueo-mm/VizLab">GitHub</a> · <a href="https://oyueo-mm.github.io/VizLab/">Demo</a></td>
 </tr>
 <tr>
-<td align="center"><b>클러스터링 도감</b><br><sub>ClusterLab</sub></td>
-<td align="center">군집화 알고리즘의 내부 작동 과정을 단계별로 시각화한 인터랙티브 도감</td>
+<td align="left"><b>클러스터링 도감</b><br><sub>ClusterLab</sub></td>
+<td align="left">군집화 알고리즘의 내부 작동 과정을 단계별로 시각화한 인터랙티브 도감</td>
 <td align="center"><a href="https://github.com/oyueo-mm/ClusterLab">GitHub</a> · <a href="https://oyueo-mm.github.io/ClusterLab/">Demo</a></td>
 </tr>
 <tr>
-<td align="center"><b>쿼리도AI</b><br><sub>QuoridorAI</sub></td>
-<td align="center">사람과 AI의 쿼리도 대국 및 AI 간 대결을 지원</td>
+<td align="left"><b>쿼리도AI</b><br><sub>QuoridorAI</sub></td>
+<td align="left">사람과 AI의 쿼리도 대국 및 AI 간 대결을 지원</td>
 <td align="center"><a href="https://github.com/oyueo-mm/QuoridorAI">GitHub</a> · <a href="https://oyueo-mm.github.io/QuoridorAI/">Demo</a></td>
 </tr>
 <tr>
-<td align="center"><b>온라인 요트다이스</b><br><sub>YachtLab</sub></td>
-<td align="center">온라인 요트다이스 | 12룰 기반 일대일 요트다이스 SOTA 인공지능 지원</td>
-<td align="center"><a href="https://github.com/oyueo-mm/YachtLab">GitHub</a> · <a href="https://oyueo-mm.github.io/YachtLab/">Demo</a></td>
+<td align="left"><b>요트다이스랩</b><br><sub>YachtLab</sub></td>
+<td align="left">AI·친구와 대전하는 12칸 요트다이스 웹 게임 (최고 AI 기대 총점 191.76점)</td>
+<td align="center"><a href="https://github.com/oyueo-mm/YachtLab">GitHub</a> · <a href="https://yachtdicelab.app/">Demo</a></td>
 </tr>
 </tbody>
 </table>
@@ -96,7 +94,6 @@ Interested in Artificial Intelligence and Computer Science.
 ## Contact
 
 <p align="center">
-<a href="https://github.com/oyueo-mm"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="22" alt="GitHub"/></a>
 <a href="https://velog.io/@oyueo-mm/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" height="22" alt="Velog"/></a>
 <a href="mailto:hoho96385210@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" height="22" alt="Gmail"/></a>
 </p>
