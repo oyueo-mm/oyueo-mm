@@ -4,7 +4,8 @@
 
 저는 명지대학교 인공지능전공 26학번으로 재학 중입니다.<br>
 저는 어려서부터 인공지능과 컴퓨터 전반에 관심이 있었고, 좋아했었고, 잘했습니다(특히 인공지능).<br>
-저는 주로 머신러닝과 강화학습 같은 인공지능 알고리즘을 구현하고, 응용하고, 적용해서 브라우저에서 바로 만져볼 수 있게 만듭니다.
+저는 주로 머신러닝과 강화학습 같은 인공지능 알고리즘을 구현하고, 응용하고, 적용해서 브라우저에서 바로 만져볼 수 있게 만듭니다.<br>
+저는 특히 보드게임과같은 전략게임에서 작동하는 예술의 경지급 인공지능을 만드는 것에 특히 관심이 있습니다.
 
 <a href="https://velog.io/@oyueo-mm/posts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-velog-dark.svg"><img src="assets/btn-velog-light.svg" width="82" alt="Velog"></picture></a>
 <a href="mailto:hoho96385210@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" width="78" alt="Email"></picture></a>
