@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp"><img src="assets/hero-light.webp" width="834" alt="oyueo-mm. 알고리즘을 밑바닥부터 구현하고, 움직이는 화면으로 보여줍니다. SGD, Momentum, Adam이 3D 손실 지형을 내려가는 애니메이션."></picture>
 
-저는 명지대학교 인공지능전공 재학 중입니다.<br>
+저는 명지대학교 인공지능전공 26학번으로 재학 중입니다.<br>
 저는 어려서부터 인공지능과 컴퓨터 전반에 관심이 있었고, 좋아했었고, 잘했습니다(특히 인공지능).<br>
 저는 주로 머신러닝과 강화학습 같은 인공지능 알고리즘을 구현하고, 응용하고, 적용해서 브라우저에서 바로 만져볼 수 있게 만듭니다.
 
